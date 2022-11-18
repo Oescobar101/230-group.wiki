@@ -30,15 +30,18 @@ All reported instances of dubious or unethical activity will be looked upon by F
 Chris Cox
 
 Chris Cox is a chief product officer and earned a bachelor's degree in symbolic systems from Stanford University. Chris started off as a software engineer in 2005 and helped build the first versions of Facebook features, News Feed is one of them. He then became director of human resources, which sets the tone for the company's culture. He then became vice president of product, building the initial product management and design teams, right before being promoted to chief product officer. Chris spends time researching and pursuing new projects on climate. 
+
 Reason: Chris has plenty of experience not only as a software engineer who knows how to come up with key features of an app/site, but knows how to set the tone for a company's culture, which could be incredibly beneficial for everybody in the company and for our consumers as well.
 
 Sheryl Sandberg
 
 Sheryl Sandberg is a chief operating officer and one of the current board of directors for Meta. Sheryl was the vice president of Global Online Sales and Operations at Google, and chief of staff for the U.S. Treasury Department under President Clinton. She also was a management consultant with McKinsey & Company and Economist with the World Bank. She received a BA summa cum laude from Harvard University and an MBA(Master of Business Administration) from Harvard Business School. In addition, she serves on the board for Woman for Woman International, ONE, and SurveyMonkey.
+
 Reason: Sheryl is an expert when it comes to finances and business decisions, and she would serve ultimately well for our company's board. Additionally, adding her to our board can make it look diverse.
 
 Ben Schwerin
 
 Ben Schwerin has been a Senior Vice President of Content and Partnerships for Snapchat since January 2021. Ben was a co-founder of Fenway Strategies, a communications advisory firm, and used to work in various roles for former President Clinton, one of them being the ONE Campaign. Additionally, he used to be a board member for Soho House & Co. He has a Bachelor's Degree in Psychology from Cornell University.
+
 Reason: Ben would be necessary to understand the behavior and reactions of our consumers by creating a communication system with our company. Also, could create advertisements for our company that can convince people to use it and how it works since he was one of the co-founders of Fenway Strategies, an organization that helps people with delivering messages the right way(book writing, message development, speechwriting,  content writing).
 
