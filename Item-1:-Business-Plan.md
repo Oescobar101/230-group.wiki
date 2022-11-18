@@ -54,6 +54,10 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 
 
 
+
+
+
+
 # **E - Strategy** 
 
 There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Case Study – Scaling From 2k Views per Year to 2.4k per Day, in One Month that In order to increase views and reach, we started by watching rival YouTube channels. In comparison to major niches, the one we were focusing on was really tiny. Nevertheless, we were up against stations that had millions of viewers and more than 200k subscribers.
