@@ -1,2 +1,3 @@
-1. A - Company Name - 
+A - Company Name 
+
 FriendZoned
