@@ -24,3 +24,5 @@ Create a Culture of Open and Honest Communication
 Everyone should feel free to express themselves at FriendZoned, especially when discussing ethical issues. It is the job of managers to foster an atmosphere where employees feel free to bring up these issues in an open and encouraging setting. When workers use their ability to stop mistakes or misconduct by asking the correct questions at the right moments, we all gain greatly.
 
 All reported instances of dubious or unethical activity will be looked upon by FriendZoned. When unethical activity is discovered, the firm will always take the necessary action. Retaliation against workers who in good faith voice sincere ethics concerns will not be tolerated.
+
+**# B - Board** 
