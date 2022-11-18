@@ -1,8 +1,8 @@
-A - Company Name 
+**A - Company Name** 
 
 FriendZoned
 
-B - Long-Term Vision Statement
+**B - Long-Term Vision Statement**
 
 The goals of our company are quite simple. We simply want to be the BEST platform that brings people worldwide closer. We're committed to fostering a safe and supportive community for everyone. Growing up in the age of social media sharing, today's young people are filtering, faceting, and feeling immense pressure to portray picture-perfect lives. Our social media platform is attempting to change all of that and promote and push for more kindness, and real connections between individuals.    
 
