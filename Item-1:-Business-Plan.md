@@ -1,8 +1,8 @@
-**A - Company Name** 
+# **A - Company Name** 
 
 FriendZoned
 
-**B - Long-Term Vision Statement**
+# **B - Long-Term Vision Statement**
 
 The goals of our company are quite simple. We simply want to be the BEST platform that brings people worldwide closer. We're committed to fostering a safe and supportive community for everyone. Growing up in the age of social media sharing, today's young people are filtering, faceting, and feeling immense pressure to portray picture-perfect lives. Our social media platform is attempting to change all of that and promote and push for more kindness, and real connections between individuals.    
 
@@ -19,7 +19,7 @@ How do we make social media BETTER for society?
 
 How to create a safe and positive environment on the internet?
 
-**C - External opportunities that exist**
+# **C - External opportunities that exist**
 
 Comarketing: The FriendZoned and Mantra Band partnership is where Friendzoned users are eligible after 6 months of friendship on the platform and can apply for the “6-month milestone Band”. A custom bracelet that has an engraving of the first date of friendship. After a year of being friends, they are eligible for the “12-month milestone Band”.  The friendship bracelets made by Mantra Band are available to qualifying FriendZoned users.
 
@@ -46,6 +46,45 @@ Link to Product World conference:
 https://productworld.co/
 
 Giveaways, hackathons, promotional deals: We could hold raffles for a chance at winning a free month of FriendZoned+ at demonstrations that are available to the existing users as well. Advertisements from different companies would be displayed on the platform in order to help other businesses grow and bring in a steady stream of ad revenue for us. It would allow those companies to set a budget for advertising that works for them, similar to other social media platforms.
+
+# **D - Teams**
+
+# **E - Strategy** 
+
+There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Case Study – Scaling From 2k Views per Year to 2.4k per Day, in One Month that In order to increase views and reach, we started by watching rival YouTube channels. In comparison to major niches, the one we were focusing on was really tiny. Nevertheless, we were up against stations that had millions of viewers and more than 200k subscribers.
+
+We began by taking a quick look at the tags they employ, the organization of their video descriptions, and the keywords they rank for. When utilized effectively, Youtube is a force multiplier for building brand recognition. We've done more than just publish and optimize movies; we've also made use of the community postings function.
+Since the majority of our audience watches the films on their phones, this capability is only available in the mobile app, which has turned out to be a gold mine. This method, however, performed better later on since only subscribers may see these posts.
+
+Dan Cucolea. 2021. YouTube case study - from 10 to 2.4K views per day. (November 2021). Retrieved October 19, 2022 from https://chillital.com/youtube-case-study/ 
+
+
+
+Here is what we can do using the OKR method to determine our direction to benefit the company in the next 3-5 years.
+OBJECTIVE: Increase Brand Awareness
+
+Key Results:
+Have 30 media calls/meetings by end of Q1
+Have 15 calls/meetings with key industry influencers
+Secure 2 speaking spots at the Annual Industry Conference
+Take advantage of trends and contribute to a community to help boost notice for our company.
+
+OBJECTIVE: Build Strong Relationships with Forrester and Gartner
+
+Key Results:
+Do 2 analyst briefings in Q1
+Submit analyst report applications
+Feature 2 analysts on our webinars
+Do 2 analyst calls - provide the new product update
+We can be noticed by using our unique friend system, the “6 month” friendship system to help our customers ease into our ecosystem. It is very different as it has a ‘wait time’ as opposed to other competitors that are instant and local. This encourages getting to know people you would not typically.
+
+
+# **F - Slogan**
+
+Our main goal is for our social networking service to be used internationally with simplicity 
+
+Create friendships with people across the world, and access to a variety of cultures
+
 
 
 
