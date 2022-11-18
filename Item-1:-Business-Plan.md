@@ -61,7 +61,7 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 
 **Oscar Escobar** is a software engineer, business investor, chairman, founder, and CEO of the social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in the tech industry.
 
-<img width="484" alt="Screen Shot 2022-11-17 at 7 32 52 PM" src="https://user-images.githubusercontent.com/65216875/202610910-b4793655-def7-4c54-b624-92506082c48c.png" height="300" width="210" ></a>
+<img width="484" alt="Screen Shot 2022-11-17 at 7 32 52 PM" src="https://user-images.githubusercontent.com/65216875/202610910-b4793655-def7-4c54-b624-92506082c48c.png" height="300" width="50" ></a>
 
 **Arman Ansari** is the lead programmer and software developer for FriendZoned. Having extensive experience in the field of social media Arman has worked as a full-stack developer for multiple social media companies in the past including Twitter, Facebook, and Instagram. When it comes down to raw skills in the fields of web development and software engineering his skills are unmatched. The combination of his problem-solving skills and life-long goal of enhancing the experience of the users propelled him to be a part of a new team working on a new future for social media known as FriendZoned.
 
