@@ -14,12 +14,12 @@ We take our principles very seriously and list them out in a way that is easy to
 
 We at FriendZoned want our company to be remembered as a positive and safe place, and to be just as memorable as the connections we know you are going to make using our services. We provide a unique “6-month” concept in order to really have our users take the time to get to know one another.
 
-## B - Motivation 
+# B - Motivation 
 Love: We love hard-working and passionate people that like doing their job on a daily basis. With this, we can offer recognition for those who exceeded our expectations or improved their skills. Also, recognizing those who work hard offers fairness inside the workspace and community. Developing trust within each other in management is another important factor since it offers comfort for everyone.
 
 Fear - What we fear is the lack of communication, favoritism, and negative attitude. There are plenty of ways to ruin a healthy culture, but these are key factors of problems and threats against the company's culture which lead to an uncomfortable working environment.
 
-## C - Summary
+# C - Summary
 
 Friendzoned’s Cultural Summary:
 * Transparent
