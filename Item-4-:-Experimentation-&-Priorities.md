@@ -5,3 +5,6 @@ Just like how it was stated in the previous OKR methods, in order to maximize wo
 For the consumer side, users of the app can receive a catalog from FriendZoned that is delivered to their inbox. testing goods, costs, or even the paper's weight. Credit card offers and charitable appeals are frequently included in marketing tests. Tens of thousands of people can receive the tests each year to help the business acquire more clients, increase their lifetime value, and even get rid of unprofitable ones.
 
 # B - Priorities
+
+Within FriendZoned, our work culture is extremely important. We must focus on building our foundation on the people who use our services. App users have the option of receiving a catalog from FriendZoned in their mailbox. evaluating products, prices, or even the weight of the paper. Marketing testing often contains credit card offers and philanthropic appeals. This is direct feedback for the users and they can give us vital information to make our app better.
+While letting them know that we are here to help, directly on the app!
