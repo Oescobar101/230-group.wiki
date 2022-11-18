@@ -1,4 +1,4 @@
-**# A - Core Items **
+# A - Core Items 
 
 Build Trust and Credibility
 
