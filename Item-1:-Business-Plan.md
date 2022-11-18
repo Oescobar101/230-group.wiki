@@ -59,7 +59,7 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 
 <a href="url"><img src="https://user-images.githubusercontent.com/89503019/202605797-a8e9b474-fb16-4635-b15a-954178e9c23f.PNG" height="300" width="250" ></a>
 
-**Oscar Escobar** is a software engineer, business investor, chairman, founder and CEO of social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in the universe.
+**Oscar Escobar** is a software engineer, business investor, chairman, founder and CEO of social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in the tech industry.
 
 
 # **E - Strategy** 
