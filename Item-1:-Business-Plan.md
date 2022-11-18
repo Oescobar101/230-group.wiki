@@ -49,7 +49,9 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 
 # **D - Teams**
 
-![](file:///Users/nishu/Desktop/IMG_1834.jpg)
+![IMG_1834](https://user-images.githubusercontent.com/89328672/202601940-b9f68595-3d58-45e2-b57f-d33edde2ef36.jpg)
+
+Utkarsh Sharma is the product manager for FriendZoned. Utkarsh Sharma is an experienced product leader who specializes in driving vision and roadmap for businesses. He focuses on collaboration between customers and the company, with cross-functional partners to deliver successful results. He brings his experience from working as a PM at Facebook and helps cultivate their social media product.
 
 # **E - Strategy** 
 
