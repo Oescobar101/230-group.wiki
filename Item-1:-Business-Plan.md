@@ -91,9 +91,7 @@ We can be noticed by using our unique friend system, the “6 month” friendshi
 
 # **F - Slogan**
 
-Our main goal is for our social networking service to be used internationally with simplicity 
-
-Create friendships with people across the world, and access to a variety of cultures
+Befriend The World
 
 
 
