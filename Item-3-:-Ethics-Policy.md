@@ -25,4 +25,4 @@ Everyone should feel free to express themselves at FriendZoned, especially when 
 
 All reported instances of dubious or unethical activity will be looked upon by FriendZoned. When unethical activity is discovered, the firm will always take the necessary action. Retaliation against workers who in good faith voice sincere ethics concerns will not be tolerated.
 
-**# B - Board**
+# B - Board
