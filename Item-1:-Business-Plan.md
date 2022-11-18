@@ -16,6 +16,7 @@ Mission - Our mission is to connect the world.
 Key Questions 
 
 How do we make social media BETTER for society? 
+
 How to create a safe and positive environment on the internet?
 
 **C - External opportunities that exist**
