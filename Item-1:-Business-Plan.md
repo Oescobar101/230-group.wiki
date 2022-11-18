@@ -56,6 +56,10 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 **John Delgado** is a content marketing professional at FriendZoned, based within Fremont, CA. that utilizes a CRM platform that helps companies attract visitors, convert leads, and close customers. Previously, John worked as a marketing manager for a tech software startup. I am working towards the honors in Computer Science, with the concentration of Software Engineering.
 
 
+<a href="url"><img src="https://user-images.githubusercontent.com/89503019/202605797-a8e9b474-fb16-4635-b15a-954178e9c23f.PNG" align="left" height="300" width="250" ></a>
+**Oscar Escobar** is a software engineer, business investor, chairman, founder and CEO of social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in this country.
+
+
 # **E - Strategy** 
 
 There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Case Study – Scaling From 2k Views per Year to 2.4k per Day, in One Month that In order to increase views and reach, we started by watching rival YouTube channels. In comparison to major niches, the one we were focusing on was really tiny. Nevertheless, we were up against stations that had millions of viewers and more than 200k subscribers.
