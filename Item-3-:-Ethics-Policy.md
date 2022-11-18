@@ -29,7 +29,7 @@ All reported instances of dubious or unethical activity will be looked upon by F
 
 Chris Cox
 
-Chris Cox is a chief product officer and earned a bachelor's degree in symbolic systems from Stanford University. Chris started off as a software engineer in 2005 and helped build the first versions of Facebook features, News Feed is one of them. He then became director of human resources, which sets the tone for the company's culture. He then became vice president of product, building the initial product management and design teams, right before being promoted to chief product officer. Chris spends time researching and pursuing new projects on climate. 
+Chris Cox is a chief product officer at Meta and earned a bachelor's degree in symbolic systems from Stanford University. Chris started off as a software engineer in 2005 and helped build the first versions of Facebook features, News Feed is one of them. He then became director of human resources, which sets the tone for the company's culture. He then became vice president of product, building the initial product management and design teams, right before being promoted to chief product officer. Chris spends time researching and pursuing new projects on climate. 
 
 Reason: Chris has plenty of experience not only as a software engineer who knows how to come up with key features of an app/site, but knows how to set the tone for a company's culture, which could be incredibly beneficial for everybody in the company and for our consumers as well.
 
