@@ -55,19 +55,22 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 
 <a href="url"><img src="https://i.imgur.com/2puspET.jpg" height="300" width="210" ></a>
 
-**John Delgado** is a content marketing professional at FriendZoned, based within Fremont, CA. that utilizes a CRM platform that helps companies attract visitors, convert leads, and close customers. Previously, John worked as a marketing manager for a tech software startup. I am working towards the honors in Computer Science, with the concentration of Software Engineering.
+**John Delgado** is a content marketing professional at FriendZoned, based within Fremont, CA. that utilizes a CRM platform that helps companies attract visitors, convert leads, and close customers. Previously, John worked as a marketing manager for a tech software startup. I am working towards honors in Computer Science, with a concentration in Software Engineering.
 
 <a href="url"><img src="https://user-images.githubusercontent.com/89503019/202605797-a8e9b474-fb16-4635-b15a-954178e9c23f.PNG" height="300" width="250" ></a>
 
-**Oscar Escobar** is a software engineer, business investor, chairman, founder and CEO of social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in the tech industry.
+**Oscar Escobar** is a software engineer, business investor, chairman, founder, and CEO of the social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in the tech industry.
 
+<a href="url"><img src="https://imgur.com/rt4Inv3" height="300" width="250" ></a>
+
+**Arman Ansari** is the lead programmer and software developer for FriendZoned. Having extensive experience in the field of social media Arman has worked as a full-stack developer for multiple social media companies in the past including Twitter, Facebook, and Instagram. When it comes down to raw skills in the fields of web development and software engineering his skills are unmatched. The combination of his problem-solving skills and life-long goal of enhancing the experience of the users propelled him to be a part of a new team working on a new future for social media known as FriendZoned.
 
 # **E - Strategy** 
 
-There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Case Study – Scaling From 2k Views per Year to 2.4k per Day, in One Month that In order to increase views and reach, we started by watching rival YouTube channels. In comparison to major niches, the one we were focusing on was really tiny. Nevertheless, we were up against stations that had millions of viewers and more than 200k subscribers.
+There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Case Study – Scaling From 2k Views per Year to 2.4k per Day, in One Month In order to increase views and reach, we started by watching rival YouTube channels. In comparison to major niches, the one we were focusing on was really tiny. Nevertheless, we were up against stations that had millions of viewers and more than 200k subscribers.
 
 We began by taking a quick look at the tags they employ, the organization of their video descriptions, and the keywords they rank for. When utilized effectively, Youtube is a force multiplier for building brand recognition. We've done more than just publish and optimize movies; we've also made use of the community postings function.
-Since the majority of our audience watches the films on their phones, this capability is only available in the mobile app, which has turned out to be a gold mine. This method, however, performed better later on since only subscribers may see these posts.
+Since the majority of our audience watches films on their phones, this capability is only available in the mobile app, which has turned out to be a gold mine. This method, however, performed better later on since only subscribers may see these posts.
 
     Dan Cucolea. 2021. YouTube case study - from 10 to 2.4K views per day. (November 2021). Retrieved October 19, 2022 from 
     https://chillital.com/youtube-case-study/ 
