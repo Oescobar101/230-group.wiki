@@ -1,1 +1,1 @@
-Welcome to the 230-group wiki!
+Welcome to the CS 230-group 8 wiki!
