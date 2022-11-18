@@ -62,7 +62,7 @@ Since the majority of our audience watches the films on their phones, this capab
 
 Here is what we can do using the OKR method to determine our direction to benefit the company in the next 3-5 years.
 
-OBJECTIVE: Increase Brand Awareness
+**OBJECTIVE: Increase Brand Awareness**
 
 Key Results:
 Have 30 media calls/meetings by end of Q1
@@ -70,7 +70,7 @@ Have 15 calls/meetings with key industry influencers
 Secure 2 speaking spots at the Annual Industry Conference
 Take advantage of trends and contribute to a community to help boost notice for our company.
 
-OBJECTIVE: Build Strong Relationships with Forrester and Gartner
+**OBJECTIVE: Build Strong Relationships with Forrester and Gartner**
 
 Key Results:
 Do 2 analyst briefings in Q1
