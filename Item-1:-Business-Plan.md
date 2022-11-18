@@ -18,3 +18,10 @@ Key Questions
 How do we make social media BETTER for society? 
 How to create a safe and positive environment on the internet?
 
+**C - External opportunities that exist**
+
+Comarketing: The FriendZoned and Mantra Band partnership is where Friendzoned users are eligible after 6 months of friendship on the platform and can apply for the “6-month milestone Band”. A custom bracelet that has an engraving of the first date of friendship. After a year of being friends, they are then eligible for the “12-month milestone Band”.  The friendship bracelets made by Mantra Band are available to qualifying FriendZoned users.
+
+Link to Mantra Band:
+
+https://www.mantraband.com/?gclid=CjwKCAjw-rOaBhA9EiwAUkLV4iGFmf7jYji9vr_xDYg6acXPoAc0Z-184bcK_s10GB3FJ7GdYMmBLxoCIG4QAvD_BwE
