@@ -56,8 +56,8 @@ There is a Youtube case study done by Dan Cucolea of Chillital named Youtube Cas
 We began by taking a quick look at the tags they employ, the organization of their video descriptions, and the keywords they rank for. When utilized effectively, Youtube is a force multiplier for building brand recognition. We've done more than just publish and optimize movies; we've also made use of the community postings function.
 Since the majority of our audience watches the films on their phones, this capability is only available in the mobile app, which has turned out to be a gold mine. This method, however, performed better later on since only subscribers may see these posts.
 
-Dan Cucolea. 2021. YouTube case study - from 10 to 2.4K views per day. (November 2021). Retrieved October 19, 2022 from https://chillital.com/youtube-case-study/ 
-
+    Dan Cucolea. 2021. YouTube case study - from 10 to 2.4K views per day. (November 2021). Retrieved October 19, 2022 from 
+    https://chillital.com/youtube-case-study/ 
 
 
 Here is what we can do using the OKR method to determine our direction to benefit the company in the next 3-5 years.
