@@ -52,10 +52,10 @@ Giveaways, hackathons, promotional deals: We could hold raffles for a chance at 
 <a href="url"><img src="https://user-images.githubusercontent.com/89328672/202601940-b9f68595-3d58-45e2-b57f-d33edde2ef36.jpg" align="left" height="300" width="250" ></a>
 **Utkarsh Sharma** is the product manager for FriendZoned. Utkarsh Sharma is an experienced product leader who specializes in driving vision and roadmap for businesses. He focuses on collaboration between customers and the company, with cross-functional partners to deliver successful results. He brings his experience from working as a PM at Facebook and helps cultivate their social media product.
 
-<a href="url"><img src="https://i.imgur.com/2puspET.jpg" align="left" height="300" width="210" ></a>
+<a href="url"><img src="https://i.imgur.com/2puspET.jpg" height="300" width="210" ></a>
 **John Delgado** is a content marketing professional at FriendZoned, based within Fremont, CA. that utilizes a CRM platform that helps companies attract visitors, convert leads, and close customers. Previously, John worked as a marketing manager for a tech software startup. I am working towards the honors in Computer Science, with the concentration of Software Engineering.
 
-<a href="url"><img src="https://user-images.githubusercontent.com/89503019/202605797-a8e9b474-fb16-4635-b15a-954178e9c23f.PNG" align="right" height="300" width="250" ></a>
+<a href="url"><img src="https://user-images.githubusercontent.com/89503019/202605797-a8e9b474-fb16-4635-b15a-954178e9c23f.PNG" height="300" width="250" ></a>
 **Oscar Escobar** is a software engineer, business investor, chairman, founder and CEO of social media platform FriendZoned. Oscar has a bachelor's degree in computer science from CSU East Bay. Before Oscar founded FriendZoned, he used to be a software engineer for Pandora, WhatsApp, and Instagram. He is undoubtedly one of the best leaders any company has seen in this country.
 
 
