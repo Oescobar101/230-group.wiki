@@ -86,7 +86,7 @@ Have 15 calls/meetings with key industry influencers
 Secure 2 speaking spots at the Annual Industry Conference
 Take advantage of trends and contribute to a community to help boost notice for our company.
 
-**OBJECTIVE: Build Strong Relationships with Forrester and Gartner**
+**OBJECTIVE: Build Strong Relationships**
 
 Key Results:
 Do 2 analyst briefings in Q1
