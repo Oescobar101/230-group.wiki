@@ -81,19 +81,19 @@ Here is what we can do using the OKR method to determine our direction to benefi
 **OBJECTIVE: Increase Brand Awareness**
 
 Key Results:
-Have 30 media calls/meetings by end of Q1
-Have 15 calls/meetings with key industry influencers
-Secure 2 speaking spots at the Annual Industry Conference
-Take advantage of trends and contribute to a community to help boost notice for our company.
+* Have 30 media calls/meetings by end of Q1
+* Have 15 calls/meetings with key industry influencers
+* Secure 2 speaking spots at the Annual Industry Conference
+* Take advantage of trends and contribute to a community to help boost notice for our company.
 
 **OBJECTIVE: Build Strong Relationships**
 
 Key Results:
 Do 2 analyst briefings in Q1
-Submit analyst report applications
-Feature 2 analysts on our webinars
-Do 2 analyst calls - provide the new product update
-We can be noticed by using our unique friend system, the “6 month” friendship system to help our customers ease into our ecosystem. It is very different as it has a ‘wait time’ as opposed to other competitors that are instant and local. This encourages getting to know people you would not typically.
+* Submit analyst report applications
+* Feature 2 analysts on our webinars
+* Do 2 analyst calls - provide the new product update
+* We can be noticed by using our unique friend system, the “6 month” friendship system to help our customers ease into our ecosystem. It is very different as it has a ‘wait time’ as opposed to other competitors that are instant and local. This encourages getting to know people you would not typically.
 
 
 # **F - Slogan**
