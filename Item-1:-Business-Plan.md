@@ -89,7 +89,7 @@ Key Results:
 **OBJECTIVE: Build Strong Relationships**
 
 Key Results:
-Do 2 analyst briefings in Q1
+* Do 2 analyst briefings in Q1
 * Submit analyst report applications
 * Feature 2 analysts on our webinars
 * Do 2 analyst calls - provide the new product update
